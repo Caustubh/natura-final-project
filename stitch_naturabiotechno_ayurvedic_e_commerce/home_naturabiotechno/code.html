@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Naturabiotechno | Ancient Wisdom, Modern Science</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#a1d494",
+                    "inverse-primary": "#a1d494",
+                    "outline-variant": "#c2c9bb",
+                    "primary": "#154212",
+                    "on-primary-fixed-variant": "#23501e",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#8ad3d7",
+                    "surface": "#fbfbe2",
+                    "tertiary": "#642503",
+                    "surface-variant": "#e4e4cc",
+                    "background": "#fbfbe2",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#ffaf8d",
+                    "on-tertiary-fixed-variant": "#76320f",
+                    "on-primary-fixed": "#002201",
+                    "inverse-surface": "#303221",
+                    "surface-tint": "#3b6934",
+                    "tertiary-container": "#823b18",
+                    "surface-dim": "#dbdcc3",
+                    "primary-container": "#2d5a27",
+                    "secondary-fixed": "#a6eff3",
+                    "surface-container-low": "#f5f5dc",
+                    "surface-bright": "#fbfbe2",
+                    "on-primary-container": "#9dd090",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#ffb596",
+                    "outline": "#72796e",
+                    "on-secondary-fixed-variant": "#004f53",
+                    "inverse-on-surface": "#f2f2d9",
+                    "surface-container": "#efefd7",
+                    "secondary-container": "#a3ecf0",
+                    "primary-fixed": "#bcf0ae",
+                    "tertiary-fixed": "#ffdbcd",
+                    "on-tertiary-fixed": "#360f00",
+                    "on-surface": "#1b1d0e",
+                    "on-background": "#1b1d0e",
+                    "surface-container-highest": "#e4e4cc",
+                    "on-secondary-container": "#1b6d71",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#eaead1",
+                    "on-surface-variant": "#42493e",
+                    "on-secondary-fixed": "#002021",
+                    "secondary": "#14696d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      body { font-family: 'Manrope', sans-serif; background-color: #fbfbe2; color: #1b1d0e; }
+      .font-serif { font-family: 'Noto Serif', serif; }
+      .glass-effect { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+      .asymmetric-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; }
+      @media (max-width: 768px) { .asymmetric-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbfbe2]/60 dark:bg-stone-950/60 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-8 py-4 max-w-full">
+<div class="text-2xl font-bold text-[#154212] dark:text-[#a3b18a] font-['Noto_Serif'] tracking-tight">
+                Naturabiotechno
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#154212] dark:text-[#a3b18a] border-b-2 border-[#154212] dark:border-[#a3b18a] pb-1 font-['Noto_Serif'] tracking-tight" href="#">Home</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#2d5a27] transition-colors duration-300 font-['Noto_Serif'] tracking-tight" href="#">Catalog</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#2d5a27] transition-colors duration-300 font-['Noto_Serif'] tracking-tight" href="#">About Us</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#2d5a27] transition-colors duration-300 font-['Noto_Serif'] tracking-tight" href="#">Consultation</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-[#154212] dark:text-[#a3b18a]">shopping_cart</button>
+<button class="material-symbols-outlined text-[#154212] dark:text-[#a3b18a]">account_circle</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section: The Living Laboratory -->
+<section class="relative min-h-[921px] flex items-center px-8 md:px-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Serene spiritual meditation background with lotus patterns and minimalist temple geometry" class="w-full h-full object-cover opacity-30 grayscale-[0.2]" data-alt="Peaceful meditation scene in a sunlit forest clearing with soft ethereal light filtering through ancient trees and subtle dust motes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8qPBFrsuDo3Ya2MwPayK2y2Cnd6GKmTOqeKfHbG6mVlGteYjZXjHgoUqIWJtHXt21DuV1MzafC_Li6rw9_KulNHyVKpPwcY8BdKS-Pyv5U-vWO8PNBfBFz4_Tmc4gwDHcK_DVslBdzp-MvGqwYs71bkyoEVg0cbMgXH_LFdEu7ujKPF_rhrmEDCNoZy0ACXbBxY2Q1C-05rCV9WY3_POT0GML6Em2bYn58mPq55eABGacf89SuwU_YyrtuYU76mehUybFnTu3uDuH"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-surface via-transparent to-primary-container/10"></div>
+</div>
+<div class="relative z-10 max-w-4xl asymmetric-grid gap-12 items-center">
+<div class="space-y-8">
+<span class="inline-block px-4 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container text-xs font-bold tracking-widest uppercase">Ancient Wisdom Meets Biotech</span>
+<h1 class="text-6xl md:text-8xl font-serif text-primary leading-[1.1] tracking-tighter">
+                        Revitalize Your <span class="italic text-tertiary">Prana</span>
+</h1>
+<p class="text-lg text-on-surface-variant font-body max-w-lg leading-relaxed">
+                        Harnessing the molecular precision of modern science to unlock the potent healing properties of traditional Ayurvedic herbs. Pure, standardized, and laboratory-verified.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-bold hover:bg-primary-container transition-all duration-300 shadow-lg shadow-primary/20">Explore Extracts</button>
+<button class="bg-secondary-container/40 text-on-secondary-container px-10 py-4 rounded-full font-bold glass-effect hover:bg-secondary-container/60 transition-all duration-300">Our Science</button>
+</div>
+</div>
+<div class="hidden md:block relative">
+<div class="w-full aspect-[4/5] rounded-[4rem] overflow-hidden shadow-2xl rotate-3 transform">
+<img alt="Herbal Essence" class="w-full h-full object-cover" data-alt="High-end studio shot of premium glass apothecary jars containing organic powders and herbal roots on a stone surface with soft lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEvXUTyO8TmPtH7u6hz3xQNmYuBGxtBk-D5d-8DX6a8OLVCk-zXzL3QLewA2cm2lI_2rCAHu9EF9PPkShrfEj2YuxYx1ksJ2zZxXbfmlJINMYDIeDLQRGjiRC7eZUm_DjV1vJ6xb46IRNcFw_Sf0ISSaxjC_1zeL5eves8PpjRGMUAWOYkACkBCTaMx164HmSfxlNdzy3QI4D6dMRsyGDyqYGQoglyF2XFyuvZunxTkkIsXuqu2GXMt4eYNX6c8RgDP86tKQVvgtJK"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-surface-container p-6 rounded-2xl glass-effect shadow-xl border border-white/20">
+<p class="text-tertiary font-serif italic text-lg">"The perfect balance of earth and lab."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Spotlight: Bento Grid Layout -->
+<section class="py-24 px-8 md:px-20 bg-surface-container-low">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="text-4xl font-serif text-primary mb-4">Featured Bio-Extracts</h2>
+<p class="text-on-surface-variant">Our signature formulations are triple-tested for bioavailability and spiritual purity, ensuring every drop carries the essence of its source.</p>
+</div>
+<button class="text-tertiary font-bold flex items-center gap-2 hover:gap-4 transition-all underline underline-offset-8">
+                    View Entire Catalog <span class="material-symbols-outlined">trending_flat</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Ashwagandha - Large Card -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl bg-surface-container h-[500px]">
+<img alt="Ashwagandha" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of Ashwagandha roots and powder in a clean laboratory setting with soft focus scientific equipment in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0MJIERSZWbj_flIpjdvBMaICrsYjOVDqv5qNgsjroZ7JhMMnHrBKbtea8INpydkMp55puSysyHyZm9b9mh4e4xbXYRH5HszTGpQbW_-jowy19PRy9CrV_Ky62j9z_ybiF_3HllWUwQ6ls-HPJPmVo888ViJOpCbPclV5xUj06kSAo4Ld1eZGPpNZrXiKhs73Duak9sh6uz9X1mkkvkJm5b22FsFNLf99YKh3OGMtq-rFpXcl726wyQW91Bf13An8xUK5Qa6EcHLdG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-0 p-10 space-y-4">
+<h3 class="text-4xl font-serif text-white">Ashwagandha Gold</h3>
+<p class="text-white/80 max-w-md">KSM-66 high-potency extract for stress resilience and cortisol management. The ultimate adaptogen for modern life.</p>
+<button class="bg-white text-primary px-6 py-2 rounded-full text-sm font-bold">Shop Formula</button>
+</div>
+</div>
+<!-- Shilajit - Tall Card -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-tertiary-container h-[500px]">
+<img alt="Shilajit" class="w-full h-full object-cover opacity-60 transition-transform duration-700 group-hover:scale-110" data-alt="Macro photo of dark resinous shilajit on a wooden spoon with Himalayan mountains in a hazy distant background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAnUp4DITtV4CQyz6whhpcbL9DENW846weIY68uDJHbQ6MgjeudfNw75oJgILniFXGrQ5p5WK7raA9eUj__PZG21dP8gLRjxKy7Zy8mPcyCNnyZw8JKpg12rniq9LLNJcRZ3ivBtNEqe2ijJjbUVCmFJiN60CIL-QQnQTfhOY8xbpmPVf3gEVzI3BChP9OxV8o1CJsPagCYwizIrA96iyqbiM_QAhWIQOttx8oeIH4mnQLNxkX_XscdWAHRjiJPn0os188DLEqPCmV"/>
+<div class="absolute inset-0 flex flex-col justify-end p-8">
+<span class="text-tertiary-fixed text-xs font-bold tracking-widest mb-2">MINERAL RICH</span>
+<h3 class="text-3xl font-serif text-white mb-4">Himalayan Shilajit</h3>
+<p class="text-white/80 text-sm mb-6">Purified resin containing 84+ minerals and fulvic acid for cellular energy and vitality.</p>
+<button class="border border-white/40 text-white hover:bg-white hover:text-tertiary transition-colors px-6 py-2 rounded-full text-sm font-bold">Discover More</button>
+</div>
+</div>
+<!-- Safed Musli - Square Card -->
+<div class="md:col-span-6 group relative overflow-hidden rounded-xl bg-surface-container h-[400px]">
+<div class="absolute inset-0 p-8 flex flex-col justify-between z-10">
+<div>
+<h3 class="text-3xl font-serif text-primary">Safed Musli</h3>
+<p class="text-on-surface-variant mt-2 max-w-xs">The 'White Gold' of Ayurveda for natural strength and restorative wellness.</p>
+</div>
+<button class="w-fit text-primary font-bold flex items-center gap-2">Add to Ritual <span class="material-symbols-outlined">add</span></button>
+</div>
+<img alt="Safed Musli" class="absolute right-0 bottom-0 w-2/3 h-full object-cover object-left opacity-40 group-hover:opacity-60 transition-opacity" data-alt="Close-up of dried Safed Musli roots in a traditional apothecary setting with glass jars in the background." src="https://lh3.googleusercontent.com/aida/ADBb0uhoBto6PgJGX0wPGEIc6nEQKQVURIpTJA_x4KPtsS1-AEi_d8I3yoTnNhHrIRaI76vLdmTNAvhWyEbYVBUJrPDT75od1IqLsX7u2kqerKmHdFnbIgU5rzEHmUboydGhBqLHB8coeygyu3Qadu0gvJneN6t56awxRKWcQBJ0gQBw5waHQdqLyVELfSIoVlhHQIvM6Y1WH_NrZ3AB9OcY0TdlfMjSpBFdrgX1rD4YNcB8XdmbChfzc09-B48i"/>
+</div>
+<!-- Laboratory Badge - Aesthetic/Social Proof Card -->
+<div class="md:col-span-6 group relative overflow-hidden rounded-xl bg-primary text-on-primary h-[400px] flex items-center justify-center text-center p-12">
+<div class="space-y-6">
+<div class="w-20 h-20 border-2 border-primary-fixed-dim rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="material-symbols-outlined text-4xl text-primary-fixed-dim">biotech</span>
+</div>
+<h3 class="text-3xl font-serif">Laboratory Verified</h3>
+<p class="text-primary-fixed-dim/80 font-body">Every batch undergoes rigorous HPLC testing to ensure active phytochemical concentrations match the ancient scrolls' promise.</p>
+<div class="flex justify-center gap-8">
+<div class="text-center">
+<div class="text-2xl font-bold">100%</div>
+<div class="text-[10px] uppercase tracking-widest">Organic</div>
+</div>
+<div class="text-center">
+<div class="text-2xl font-bold">Zero</div>
+<div class="text-[10px] uppercase tracking-widest">Fillers</div>
+</div>
+<div class="text-center">
+<div class="text-2xl font-bold">Non</div>
+<div class="text-[10px] uppercase tracking-widest">GMO</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Philosophy Section: Asymmetric Content -->
+<section class="py-24 px-8 md:px-20 overflow-hidden">
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-20">
+<div class="w-full md:w-1/2 relative">
+<!-- Overlapping Image Pattern -->
+<div class="relative z-10 w-4/5 aspect-square rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Mindfulness" class="w-full h-full object-cover" data-alt="Woman practicing yoga in a bright modern studio with large windows and lush green plants in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_wDDcSqA9hyMjS82y3rPqpC_q1NPhL7_g08MO7MHRZ-dcT9A07Au3RT_c8nuTIcqjFkCDUMBTi-Fq9oEA0bGKG9qqLj_uon6RWd_muBn-zh2HSGrnS60bI_pb_wSmJv0M_yJVedsNk_pxI5ny2_jzYrHzlfvwQnCDwbCZVzv9p3ME1YC9-Xo_ikLn--g-SACe4ZjH-NX0ps_gYCp3yZGFU-poIqmTd1SJo5JZeGYhPuvvtCRdxfUXE1oPDFPSfNiq7uYcyjUftT2Q"/>
+</div>
+<div class="absolute -right-4 -bottom-12 z-20 w-3/5 aspect-square rounded-2xl overflow-hidden border-8 border-surface shadow-2xl">
+<img alt="Biotech Extraction" class="w-full h-full object-cover" data-alt="A close-up of a laboratory pipette dropping a clear liquid into a leaf extract in a petri dish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsif_WimhUn3kTz2buzCZzISf8Hx9rBZI3K6vzrz-yyT-QD-ASVbM3-bBrXP8Cm7GRcvT0NxDsP04qGpnNUelPNiC2UIyeASNF3HyCu12FsjAk2jCJvthtgEjkPIFVGmFfayQPpPxON7zY3eeQz5Ctszu-jzPlwqIpHGMYqYHwl3tI5zqfu8Nw4qZLXd6HzA2j3Bw8YKp3gOpyHvq-uBZqcYmUQRAgZJgiimyVcuKZmRvUgw1DIJA4oW1qn1wG0LoUMRuvhNucNcV1"/>
+</div>
+</div>
+<div class="w-full md:w-1/2 space-y-8">
+<h2 class="text-5xl font-serif text-primary leading-tight">Beyond Wellness: <br/><span class="text-tertiary italic">Molecular Spirituality</span></h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                        We believe that the molecules found in nature are the physical manifestation of divine intent. Our laboratory doesn't just extract chemicals; we preserve the "Prana" (life force) of every herb through low-temperature solvent-free technology.
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div class="space-y-2">
+<h4 class="text-primary font-bold">Ethical Sourcing</h4>
+<p class="text-sm text-on-surface-variant">Directly from community-managed farms in the Himalayan foothills.</p>
+</div>
+<div class="space-y-2">
+<h4 class="text-primary font-bold">Bio-Standardized</h4>
+<p class="text-sm text-on-surface-variant">Precise concentrations of withanolides and fulvic acids every time.</p>
+</div>
+</div>
+<button class="group flex items-center gap-3 text-primary font-bold uppercase tracking-widest text-sm">
+                        Our Ethical Charter 
+                        <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Newsletter / Community Section -->
+<section class="py-24 px-8">
+<div class="max-w-5xl mx-auto rounded-[3rem] bg-surface-container-high p-12 md:p-20 text-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-32 h-32 bg-primary-container/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 right-0 w-48 h-48 bg-tertiary-container/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2"></div>
+<h2 class="text-4xl font-serif text-primary mb-6">Join the Digital Sanctuary</h2>
+<p class="text-on-surface-variant mb-10 max-w-xl mx-auto">Receive weekly insights on Ayurvedic bio-hacking, meditation rituals, and early access to our limited-batch seasonal extracts.</p>
+<form class="max-w-md mx-auto flex flex-col md:flex-row gap-4">
+<input class="flex-1 bg-surface border-none rounded-full px-8 py-4 focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline" placeholder="Your essence (email)" type="email"/>
+<button class="bg-tertiary text-on-tertiary px-10 py-4 rounded-full font-bold hover:bg-tertiary-container transition-colors">Subscribe</button>
+</form>
+<p class="mt-6 text-xs text-outline italic">Respecting your inbox as a sacred space.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-16 pb-8 bg-[#efefd7] dark:bg-stone-900">
+<div class="flex flex-col items-center gap-6 px-10">
+<div class="text-lg font-serif italic text-[#154212] dark:text-[#a3b18a]">Naturabiotechno</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-12">
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#642503] transition-colors duration-300 font-['Manrope'] text-sm tracking-wide" href="#">Sustainability</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#642503] transition-colors duration-300 font-['Manrope'] text-sm tracking-wide" href="#">Lab Results</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#642503] transition-colors duration-300 font-['Manrope'] text-sm tracking-wide" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#642503] transition-colors duration-300 font-['Manrope'] text-sm tracking-wide" href="#">Terms of Service</a>
+</div>
+<div class="text-stone-500 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide text-center">
+                © 2024 Naturabiotechno. Ancient Wisdom, Modern Science.
+            </div>
+<div class="flex gap-4 mt-4">
+<span class="material-symbols-outlined text-stone-400">eco</span>
+<span class="material-symbols-outlined text-stone-400">science</span>
+<span class="material-symbols-outlined text-stone-400">self_improvement</span>
+</div>
+</div>
+</footer>
+</body></html>

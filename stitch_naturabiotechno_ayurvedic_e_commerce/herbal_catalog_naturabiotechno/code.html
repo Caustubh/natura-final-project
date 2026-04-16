@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Catalog | Naturabiotechno</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#a1d494",
+                    "inverse-primary": "#a1d494",
+                    "outline-variant": "#c2c9bb",
+                    "primary": "#154212",
+                    "on-primary-fixed-variant": "#23501e",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#8ad3d7",
+                    "surface": "#fbfbe2",
+                    "tertiary": "#642503",
+                    "surface-variant": "#e4e4cc",
+                    "background": "#fbfbe2",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#ffaf8d",
+                    "on-tertiary-fixed-variant": "#76320f",
+                    "on-primary-fixed": "#002201",
+                    "inverse-surface": "#303221",
+                    "surface-tint": "#3b6934",
+                    "tertiary-container": "#823b18",
+                    "surface-dim": "#dbdcc3",
+                    "primary-container": "#2d5a27",
+                    "secondary-fixed": "#a6eff3",
+                    "surface-container-low": "#f5f5dc",
+                    "surface-bright": "#fbfbe2",
+                    "on-primary-container": "#9dd090",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#ffb596",
+                    "outline": "#72796e",
+                    "on-secondary-fixed-variant": "#004f53",
+                    "inverse-on-surface": "#f2f2d9",
+                    "surface-container": "#efefd7",
+                    "secondary-container": "#a3ecf0",
+                    "primary-fixed": "#bcf0ae",
+                    "tertiary-fixed": "#ffdbcd",
+                    "on-tertiary-fixed": "#360f00",
+                    "on-surface": "#1b1d0e",
+                    "on-background": "#1b1d0e",
+                    "surface-container-highest": "#e4e4cc",
+                    "on-secondary-container": "#1b6d71",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#eaead1",
+                    "on-surface-variant": "#42493e",
+                    "on-secondary-fixed": "#002021",
+                    "secondary": "#14696d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav bg-[#fbfbe2]/60 dark:bg-stone-950/60 shadow-sm transition-all duration-500 ease-in-out">
+<div class="flex justify-between items-center px-8 py-4 max-w-full">
+<div class="text-2xl font-bold text-[#154212] dark:text-[#a3b18a] font-['Noto_Serif'] tracking-tight">Naturabiotechno</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-stone-600 dark:text-stone-400 font-['Noto_Serif'] tracking-tight hover:text-[#2d5a27] transition-colors duration-300" href="#">Home</a>
+<a class="text-[#154212] dark:text-[#a3b18a] border-b-2 border-[#154212] dark:border-[#a3b18a] pb-1 font-['Noto_Serif'] tracking-tight hover:text-[#2d5a27] transition-colors duration-300" href="#">Catalog</a>
+<a class="text-stone-600 dark:text-stone-400 font-['Noto_Serif'] tracking-tight hover:text-[#2d5a27] transition-colors duration-300" href="#">About Us</a>
+<a class="text-stone-600 dark:text-stone-400 font-['Noto_Serif'] tracking-tight hover:text-[#2d5a27] transition-colors duration-300" href="#">Consultation</a>
+</div>
+<div class="flex items-center gap-6 text-[#154212] dark:text-[#a3b18a]">
+<button class="hover:text-[#2d5a27] transition-colors duration-300"><span class="material-symbols-outlined">shopping_cart</span></button>
+<button class="hover:text-[#2d5a27] transition-colors duration-300"><span class="material-symbols-outlined">account_circle</span></button>
+</div>
+</div>
+</nav>
+<main class="pt-28 pb-20">
+<!-- Hero Section / Header -->
+<section class="px-8 mb-16 max-w-7xl mx-auto">
+<div class="relative overflow-hidden rounded-xl bg-primary-container p-12 md:p-20 flex flex-col md:flex-row items-center gap-12">
+<div class="relative z-10 w-full md:w-1/2">
+<span class="text-on-primary-container font-label text-sm tracking-[0.2em] mb-4 block">PREMIUM APOTHECARY</span>
+<h1 class="text-4xl md:text-6xl text-white font-headline font-bold leading-tight mb-6 -tracking-wider">Nature's Wisdom, <br/>Scientifically Refined.</h1>
+<p class="text-on-primary-container/80 text-lg max-w-md leading-relaxed">Discover our curated collection of biotechnologically enhanced Ayurvedic extracts designed for modern vitality.</p>
+</div>
+<div class="w-full md:w-1/2 h-64 md:h-96 rounded-xl overflow-hidden shadow-2xl transform rotate-3">
+<img alt="Laboratory apothecary" class="w-full h-full object-cover" data-alt="Close-up of premium glass apothecary jars containing botanical powders and resins on a sunlit dark wood laboratory shelf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCoQMNz8Yitjt4qrrWapfpy5-QkXptjoGRbBGbTxa6NIruW2vY8TmBOfRuE3i3N1ROe23dnxjmLFGLYSXMe6y5UG7aSALhYsgqQUA3QywR2jGKsEkDPbR4-dsJLLfZPtnDeUYfNFAwNVHUHQAoEkhmqZm8O1I0-SgCUcD-7AF74T9uF6NrmUk6C4eZBaFxf9T687hk4szZUUUYr0f2h6q-odRXmEZYFMi5eNxVUo6ZAAqMxoI6JxUzpkOMqjdfwxCHq5e2FrWkNHoA"/>
+</div>
+<!-- Subtle Texture Overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary via-transparent to-transparent"></div>
+</div>
+</section>
+<!-- Catalog Grid -->
+<section class="px-8 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="text-3xl text-on-surface font-headline font-bold mb-2">The Biological Collection</h2>
+<p class="text-on-surface-variant font-body">Refined extracts for mental clarity, physical endurance, and hormonal balance.</p>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-2 rounded-full border border-outline-variant hover:bg-surface-container-low transition-colors text-sm font-medium">Filter</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant hover:bg-surface-container-low transition-colors text-sm font-medium">Sort By: Featured</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Product 1: Ashwagandha -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-500 hover:shadow-xl hover:-translate-y-1">
+<div class="aspect-[4/5] overflow-hidden relative">
+<img alt="Ashwagandha" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Artistic studio shot of Ashwagandha root beside a sleek dark glass supplement bottle, soft moody lighting, botanical aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh8_9iwGETOpWPm5ei9Gk5DIXNWwkp-BACsadAhUjMwv9dufOLB72j2UzwF9zC9fi0QzLIQK2xad7iDh78w25VbWrqWmlr7IQwQd3fw2x1uxmyCPye0nsN6pJ2bL35XyKryWWgu9PPzxyOYBmtlQ3pRJPJ3lwkZibCNBnTlgoFPo_tBtUXgwXE7pBbLXRrzvJoEmiiB2aQ7XXJlm9PBQeb1LW5Qk7b4sXRmFGCGdGuYUdbEJ3Iln7L7YS0zRl8KlTJffiT5G-QWHyV"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary text-[10px] px-3 py-1 rounded-full tracking-widest font-bold">BESTSELLER</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline font-bold text-on-surface">Ashwagandha</h3>
+<span class="text-xl font-body font-bold text-primary">$42.00</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Standardized to 10% Withanolides for optimal cortisol regulation and stress resilience.</p>
+<div class="flex items-center gap-2 mb-8">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[10px] text-outline tracking-wider font-bold">128 REVIEWS</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-bold tracking-wide hover:bg-primary-container transition-colors flex items-center justify-center gap-2">
+                            Add to Cart
+                            <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 2: Shilajit -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-500 hover:shadow-xl hover:-translate-y-1 lg:mt-12">
+<div class="aspect-[4/5] overflow-hidden relative">
+<img alt="Shilajit" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Raw black Himalayan Shilajit resin in a small ceramic bowl next to a dropper bottle on a slate stone background, atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx-C4hsfdvEi-kKoB5dWP27RrzS-6gutAKZ6Zq7H_SeUebiNSJydAwK4lNgVvHO1R9EsrA2jiJHsUNfvGOguVrbVa3LpZH_8Kb8G0WexbnuqHyd3UZ9cqOpmfoQoVs4pDsRMQXW9dM4UuttLyCP3SAIl0jZap77hm27aUHD-kM3Nknt2rDzqrsnnd5lBxz3s2uc_KGXOUe0KTdtfDjrDFJfoQyAW7lqgz1vZrQGq52rVAxTrJsXcVrh6Uf7HtcmbGglExzNAVfnbyO"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary text-on-tertiary text-[10px] px-3 py-1 rounded-full tracking-widest font-bold">POTENT</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline font-bold text-on-surface">Shilajit</h3>
+<span class="text-xl font-body font-bold text-primary">$68.00</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Purified Himalayan resin containing over 84 minerals and high fulvic acid content.</p>
+<div class="flex items-center gap-2 mb-8">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[10px] text-outline tracking-wider font-bold">94 REVIEWS</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-bold tracking-wide hover:bg-primary-container transition-colors flex items-center justify-center gap-2">
+                            Add to Cart
+                            <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 3: Safed Musli -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-500 hover:shadow-xl hover:-translate-y-1">
+<div class="aspect-[4/5] overflow-hidden relative">
+<img alt="Dried Safed Musli roots" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="High-quality botanical photograph of dried Safed Musli (Chlorophytum borivilianum) roots, appearing as small, thin, woody cream-colored sticks, arranged neatly on a textured beige surface, soft natural lighting, professional apothecary aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADLdXcWMDtluxbwHYY0erVyhsINSqaSWKrsnNmSAORxPiDctqxeD7pl4a8L1zvyT5H3UJFvR5qfp4-rC_kTx7EMkVsaX7Q7z-3-e1mpJfjqSd1i6FSYkQmg5G4d7THomVGFCu8qNUWif31HpqB9dUKThV-6cfizgtQbqiS3h0XvJfFOFOfAkwF3Vz3OsAcvpdXdU2z0A39z8wo8bAgnlUMJ6Phw81IGR2NtIYPDfLi-Of-1js-Cxm7mqbgU0l0U2DKg8q7jOdV-Rrw"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary text-on-secondary text-[10px] px-3 py-1 rounded-full tracking-widest font-bold">NEW ARRIVAL</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline font-bold text-on-surface">Safed Musli</h3>
+<span class="text-xl font-body font-bold text-primary">$35.00</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">A powerful revitalizer focused on enhancing physical strength and overall vitality.</p>
+<div class="flex items-center gap-2 mb-8">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<span class="text-[10px] text-outline tracking-wider font-bold">42 REVIEWS</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-bold tracking-wide hover:bg-primary-container transition-colors flex items-center justify-center gap-2">
+                            Add to Cart
+                            <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 4: Brahmi -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-500 hover:shadow-xl hover:-translate-y-1 lg:mt-[-48px]">
+<div class="aspect-[4/5] overflow-hidden relative">
+<img alt="Brahmi" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="High-quality botanical illustration of the Brahmi herb (Bacopa monnieri), showing its small green leaves and tiny white flowers, in a style consistent with a modern Ayurvedic apothecary, clean background, soft natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdi-QB_tztt6HO-6MJ6wTwcewbQOwZbqKilST8DApM6zc4AMdNiNZOq0kwJTFi3FPrhfl8cGlKyWA7AkgJMgety6lQqsEtqFfu4LL_nTW3WKYi0R9j6OPzB_px2PCNDehReD23DF9KorKbtuEc495PFrOa2yGZhJBmScEYU6v-YQ9z4hZYGjHasGAuBrksbl8nwMMxbJZym_-qd6X-gfMDlYM-31P2RFI3JkCbhMnzx7RgeKQ-KeYS-1SY8itwjs8nFBZYPnEXSv9K"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline font-bold text-on-surface">Brahmi</h3>
+<span class="text-xl font-body font-bold text-primary">$29.00</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">A potent medicinal herb and traditional nootropic, optimized for cognitive enhancement, memory retention, and neurological health.</p>
+<div class="flex items-center gap-2 mb-8">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[10px] text-outline tracking-wider font-bold">215 REVIEWS</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-bold tracking-wide hover:bg-primary-container transition-colors flex items-center justify-center gap-2">
+                            Add to Cart
+                            <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 5: Triphala -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-500 hover:shadow-xl hover:-translate-y-1">
+<div class="aspect-[4/5] overflow-hidden relative">
+<img alt="Triphala" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Trio of traditional Ayurvedic dried fruits - Amla, Haritaki, Bibhitaki - in a rustic wooden bowl on a linen cloth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHyjogf_7owwwB5MZ9iI75_gra4N1fdx4VOzRbaT9dT5x25ecIUkX_mlkV8qn6yZ-46H-NJ_bC8bqjB53C1q-Hxe66jlZBc8R-twn7wH_V8t3T9LXxLTEbu0cQtJeARB8opwBfH6b74s9i5tjW4vgrSgCGMEyoIqnkA_akeUTmK85zn8FBLU_c60dgPH0i8YfML3x-EWTTWvTFe9_vIvHd5Ep9og-ZLKaK7ovumAwbDZHXvGgRtDFbpyLuBDw4mjnOaf8vkq00V3Xp"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline font-bold text-on-surface">Triphala</h3>
+<span class="text-xl font-body font-bold text-primary">$24.00</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">A traditional blend of three fruits for digestive harmony and internal cleansing.</p>
+<div class="flex items-center gap-2 mb-8">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<span class="text-[10px] text-outline tracking-wider font-bold">310 REVIEWS</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-bold tracking-wide hover:bg-primary-container transition-colors flex items-center justify-center gap-2">
+                            Add to Cart
+                            <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 6: Shatavari -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-500 hover:shadow-xl hover:-translate-y-1 lg:mt-12">
+<div class="aspect-[4/5] overflow-hidden relative">
+<img alt="Shatavari" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Delicate Shatavari roots and green sprigs on a minimalist white ceramic plate, high-key bright lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeJVa3_KdZeDzfG8Hgn7_2Ie9vfwT8JLWL3cEEkACdKI6Q6Ej9ZPTIqWcUEDcP_gf55R8MVdBiKXB_RA_t5hfQE2m9fvqwn6yrOxwmXoQxQuPPu8wE5hbmtg7e5N1fuUtt4H5nYTwoqQivYDGeasjL1BfE9lfEMCTJmksBSH5idnTjLQv9D94TTFEaaBV7eWyVnIIAZnPyNdZfu2qW_yjVdEJE89gjvsIEH3qb8WUJEtPwyooimIZMePjH4v8DE0H8dskOcO9oPx_A"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline font-bold text-on-surface">Shatavari</h3>
+<span class="text-xl font-body font-bold text-primary">$38.00</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Biological extract optimized for female hormonal balance and reproductive health.</p>
+<div class="flex items-center gap-2 mb-8">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[10px] text-outline tracking-wider font-bold">186 REVIEWS</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-bold tracking-wide hover:bg-primary-container transition-colors flex items-center justify-center gap-2">
+                            Add to Cart
+                            <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Community Section -->
+<section class="mt-24 px-8 max-w-7xl mx-auto">
+<div class="bg-surface-container rounded-xl p-12 text-center relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="text-3xl font-headline font-bold mb-4">Join the Sanctuary</h2>
+<p class="text-on-surface-variant max-w-lg mx-auto mb-8 font-body">Receive exclusive insights into our latest laboratory findings and ancient Ayurvedic rituals.</p>
+<div class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+<input class="flex-1 bg-surface-container-high border-none rounded-full px-6 py-4 focus:ring-2 focus:ring-secondary/30 text-on-surface outline-none" placeholder="email@address.com" type="email"/>
+<button class="bg-tertiary text-white px-8 py-4 rounded-full font-bold hover:opacity-90 transition-opacity">Subscribe</button>
+</div>
+</div>
+<!-- Subtle background design -->
+<div class="absolute -bottom-24 -right-24 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-secondary/5 rounded-full blur-3xl"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-16 pb-8 bg-[#efefd7] dark:bg-stone-900 border-none">
+<div class="flex flex-col items-center gap-6 px-10">
+<div class="text-lg font-serif italic text-[#154212] dark:text-[#a3b18a]">Naturabiotechno</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-stone-500 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide hover:text-[#642503] transition-colors duration-300" href="#">Sustainability</a>
+<a class="text-stone-500 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide hover:text-[#642503] transition-colors duration-300" href="#">Lab Results</a>
+<a class="text-stone-500 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide hover:text-[#642503] transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide hover:text-[#642503] transition-colors duration-300" href="#">Terms of Service</a>
+</div>
+<div class="mt-8 text-stone-500 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide text-center">
+                © 2024 Naturabiotechno. Ancient Wisdom, Modern Science.
+            </div>
+<div class="flex gap-4 mt-4">
+<a class="w-10 h-10 rounded-full flex items-center justify-center border border-outline-variant text-[#154212] hover:bg-primary-container hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 rounded-full flex items-center justify-center border border-outline-variant text-[#154212] hover:bg-primary-container hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">group</span>
+</a>
+<a class="w-10 h-10 rounded-full flex items-center justify-center border border-outline-variant text-[#154212] hover:bg-primary-container hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>

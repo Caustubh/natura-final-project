@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Naturabiotechno - Login &amp; Sign Up</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#a1d494",
+                    "inverse-primary": "#a1d494",
+                    "outline-variant": "#c2c9bb",
+                    "primary": "#154212",
+                    "on-primary-fixed-variant": "#23501e",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#8ad3d7",
+                    "surface": "#fbfbe2",
+                    "tertiary": "#642503",
+                    "surface-variant": "#e4e4cc",
+                    "background": "#fbfbe2",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#ffaf8d",
+                    "on-tertiary-fixed-variant": "#76320f",
+                    "on-primary-fixed": "#002201",
+                    "inverse-surface": "#303221",
+                    "surface-tint": "#3b6934",
+                    "tertiary-container": "#823b18",
+                    "surface-dim": "#dbdcc3",
+                    "primary-container": "#2d5a27",
+                    "secondary-fixed": "#a6eff3",
+                    "surface-container-low": "#f5f5dc",
+                    "surface-bright": "#fbfbe2",
+                    "on-primary-container": "#9dd090",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#ffb596",
+                    "outline": "#72796e",
+                    "on-secondary-fixed-variant": "#004f53",
+                    "inverse-on-surface": "#f2f2d9",
+                    "surface-container": "#efefd7",
+                    "secondary-container": "#a3ecf0",
+                    "primary-fixed": "#bcf0ae",
+                    "tertiary-fixed": "#ffdbcd",
+                    "on-tertiary-fixed": "#360f00",
+                    "on-surface": "#1b1d0e",
+                    "on-background": "#1b1d0e",
+                    "surface-container-highest": "#e4e4cc",
+                    "on-secondary-container": "#1b6d71",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#eaead1",
+                    "on-surface-variant": "#42493e",
+                    "on-secondary-fixed": "#002021",
+                    "secondary": "#14696d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3 { font-family: 'Noto Serif', serif; }
+        .glass-panel {
+            background: rgba(251, 251, 226, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(194, 201, 187, 0.15);
+        }
+        .organic-gradient {
+            background: radial-gradient(circle at top right, #2d5a27 0%, #154212 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen selection:bg-primary-fixed selection:text-on-primary-fixed">
+<main class="min-h-screen flex items-center justify-center relative overflow-hidden p-6">
+<!-- Peaceful Background Element -->
+<div class="absolute inset-0 z-0">
+<img alt="soft morning fog rolling over a lush green forest canopy with gentle sunbeams breaking through the trees" class="w-full h-full object-cover opacity-30 grayscale-[20%] sepia-[10%]" data-alt="soft morning fog rolling over a lush green forest canopy with gentle sunbeams breaking through the trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-z0n5kGjqLAmllGhBNFnySIwN9rnMf2-8j1qCVW3L8q_tf9iKsyf3hpP_mE2FqbH7DvyINHmN0rFqE6jd44kMni4zSugitXJ8gQ6u-tX-BB4uN4Te39JKtIQ7k16l2f0KW0ulz6JYCcxLPicWfrOipgjyDHW3nz-pEP-Nd-SAhC60lf1hbjEmSjXvNE0BGXrrW-S_XmoYun9Tnm6Q6gq50gBe21wq__YHCdo6ucgkmFgeHWkXDX4-rYSBQpaS2sNJEFcjpOboxL62"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-surface via-surface/80 to-transparent"></div>
+</div>
+<!-- Auth Container -->
+<div class="relative z-10 w-full max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-0 overflow-hidden rounded-xl shadow-2xl bg-surface-container-lowest">
+<!-- Left Side: Aesthetic/Branding -->
+<div class="hidden md:flex flex-col justify-between p-12 organic-gradient text-on-primary">
+<div class="space-y-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">eco</span>
+<span class="font-headline text-2xl font-bold tracking-tight italic">Naturabiotechno</span>
+</div>
+<div class="pt-8">
+<h2 class="text-4xl lg:text-5xl font-bold leading-tight -tracking-[0.02em]">Where Ancient Wisdom <br/>Meets Science.</h2>
+<p class="mt-6 text-on-primary-container font-body text-lg max-w-sm leading-relaxed opacity-90">
+                            Enter our digital sanctuary to access personalized Ayurvedic protocols and biotechnological breakthroughs.
+                        </p>
+</div>
+</div>
+<div class="glass-panel p-6 rounded-xl">
+<p class="italic text-sm font-body text-on-surface">"The body is a laboratory of nature. We help you listen to its signals."</p>
+<div class="mt-4 flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-primary-fixed-dim flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">biotech</span>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface">Scientific Advisory Board</p>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant">Validated Research</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Side: Form Content -->
+<div class="p-8 md:p-16 flex flex-col justify-center bg-surface-container-lowest">
+<div class="mb-10 text-center md:text-left">
+<h1 class="text-3xl font-headline font-bold text-primary mb-2">Welcome Back</h1>
+<p class="text-on-surface-variant font-body">Sign in to your sanctuary account.</p>
+</div>
+<form class="space-y-6">
+<div class="space-y-1">
+<label class="text-sm font-semibold text-on-surface ml-1 font-label">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">mail</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-high border-none rounded-xl focus:ring-2 focus:ring-secondary/30 transition-all placeholder:text-outline" placeholder="name@nature.com" type="email"/>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-center px-1">
+<label class="text-sm font-semibold text-on-surface font-label">Password</label>
+<a class="text-xs text-tertiary hover:underline font-medium" href="#">Forgot Password?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">lock</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-high border-none rounded-xl focus:ring-2 focus:ring-secondary/30 transition-all placeholder:text-outline" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="flex items-center gap-3 px-1">
+<input class="rounded-sm border-outline-variant text-primary focus:ring-primary h-4 w-4" id="remember" type="checkbox"/>
+<label class="text-sm text-on-surface-variant font-body" for="remember">Keep me signed in for 30 days</label>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-full font-bold text-lg hover:shadow-lg hover:shadow-primary/20 transition-all transform hover:-translate-y-0.5" type="submit">
+                        Sign In
+                    </button>
+</form>
+<div class="mt-10">
+<div class="relative flex items-center justify-center">
+<div class="flex-grow border-t border-outline-variant/30"></div>
+<span class="px-4 text-xs font-label uppercase tracking-widest text-outline bg-surface-container-lowest">Or continue with</span>
+<div class="flex-grow border-t border-outline-variant/30"></div>
+</div>
+<div class="mt-8 flex gap-4">
+<button class="flex-1 py-3 px-4 rounded-xl border border-outline-variant/40 flex items-center justify-center gap-2 hover:bg-surface-container-low transition-colors">
+<img alt="Google Logo" class="w-5 h-5" data-alt="Official Google G logo in its standard multicolor palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb6iH7o8D0cHcnI2BtPbxHGBOtHXLZmUTBdoiAoVpdNgIrUwZRxu8UrPer09RqTXki6SHZh7ITwK0FDM3jQ0g1tUm6Jb_Qvmzc5Mt00RfP8Eu8uhUsoMMuXpaMWnxedhbUimG4LkS1ecpA_fQmnitw8b5izX7pSV05cyhV0KkelZFDYsPPnlpPeYXY6dZbDuHxq06ODqH0xVyH45iu74LBa2vTb67pYTng7z-L0BPrneJKufWQVNuMfms1iJNRKej3ZNjMX4KlmlGT"/>
+<span class="text-sm font-semibold text-on-surface">Google</span>
+</button>
+<button class="flex-1 py-3 px-4 rounded-xl border border-outline-variant/40 flex items-center justify-center gap-2 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-on-surface">ios</span>
+<span class="text-sm font-semibold text-on-surface">Apple</span>
+</button>
+</div>
+</div>
+<div class="mt-12 text-center">
+<p class="text-on-surface-variant text-sm font-body">
+                        New to Naturabiotechno? 
+                        <a class="text-primary font-bold ml-1 hover:underline" href="#">Create an account</a>
+</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Information (Simplified for focus) -->
+<footer class="w-full py-8 text-center bg-surface">
+<p class="text-xs text-outline font-label tracking-widest">
+            © 2024 Naturabiotechno. Ancient Wisdom, Modern Science.
+        </p>
+<div class="mt-4 flex justify-center gap-6">
+<a class="text-[10px] uppercase text-outline hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-[10px] uppercase text-outline hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-[10px] uppercase text-outline hover:text-primary transition-colors" href="#">Lab Certifications</a>
+</div>
+</footer>
+</body></html>
